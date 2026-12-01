@@ -1,0 +1,36 @@
+COMPARISON OF KNN AND DECISION TREE
+-----------------------------------
+Dataset rows: 4521
+Train/validation/test rows: 2712 / 904 / 905
+
+VALIDATION RESULTS
+------------------
+KNN (n_neighbors=3): Validation F1-score = 0.149
+KNN (n_neighbors=5): Validation F1-score = 0.092
+KNN (n_neighbors=9): Validation F1-score = 0.052
+Decision Tree (max_depth=3): Validation F1-score = 0.034
+Decision Tree (max_depth=5): Validation F1-score = 0.067
+Decision Tree (max_depth=8): Validation F1-score = 0.115
+
+CHOSEN CLASSIFIER
+-----------------
+Classifier: KNN
+Selected n_neighbors: 3
+Best validation F1-score: 0.149
+
+FINAL TEST RESULTS
+------------------
+
+Confusion matrix (2 x 2):
+[[779  22]
+ [ 91  13]]
+
+Precision: 0.371
+Recall: 0.125
+F1-score: 0.187
+ROC-AUC: 0.583
+
+CONCLUSION
+----------
+The selected model missed 91 actual subscribers as false negatives.
+Its recall is 0.125, which means it correctly identified 12.5% of actual subscribers. Higher recall means fewer actual subscribers are missed.
